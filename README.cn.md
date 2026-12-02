@@ -30,8 +30,8 @@ x install zimfw
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -48,7 +48,7 @@ x install zimfw
 
 ## 流行度
 
-- **Star**: 4,726 · **Fork**: 181 · **开放 issue**: 328 · **贡献者**: 42
+- **Star**: 4,728 · **Fork**: 181 · **开放 issue**: 328 · **贡献者**: 42
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install zimfw
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 0 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-02 | 3 | 0 | 0 | 0 | 0 | 16 |
-| 90d | 2026-09-02 | 3 | 0 | 0 | 0 | 0 | 17 |
-| last180d | 2026-06-04 | 4 | 0 | 0 | 0 | 0 | 21 |
-| 360d | 2025-12-06 | 5 | 0 | 0 | 1 | 2 | 27 |
-| last720d | 2024-12-11 | 10 | 1 | 0 | 9 | 5 | 78 |
+| 30d | 2026-11-02 | 2 | 0 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-03 | 3 | 0 | 0 | 0 | 0 | 16 |
+| 90d | 2026-09-03 | 3 | 0 | 0 | 0 | 0 | 17 |
+| last180d | 2026-06-05 | 4 | 0 | 0 | 0 | 0 | 21 |
+| 360d | 2025-12-07 | 5 | 0 | 0 | 1 | 2 | 27 |
+| last720d | 2024-12-12 | 10 | 1 | 0 | 9 | 5 | 78 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ zimfw 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:55:46Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:40:50Z._
