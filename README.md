@@ -22,7 +22,7 @@ Total: **2,357** lines of code across **35** files in the top 5 languages.
 | Zsh | 1,123 | 97 | 37 | 1 |
 | Bash | 43 | 2 | 2 | 1 |
 | Makefile | 13 | 0 | 4 | 1 |
-| Markdown | 0 | 748 | 193 | 2 |
+| Markdown | 0 | 751 | 193 | 2 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.21.1` (2026-11-17)
-- **Last commit**: 2026-11-17
+- **Last commit**: 2026-12-04
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 4,729 · **Forks**: 182 · **Open issues**: 328 · **Contributors**: 42
+- **Stars**: 4,731 · **Forks**: 182 · **Open issues**: 328 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 30 · **Open PRs**: 1 · **Closed issues**: 306 · **Open issues**: 22 · **Commits**: 767
+- **Releases**: 45 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 306 · **Open issues**: 22 · **Commits**: 770
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 0 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-05 | 3 | 0 | 1 | 0 | 0 | 16 |
-| 90d | 2026-09-05 | 3 | 0 | 1 | 0 | 0 | 17 |
-| last180d | 2026-06-07 | 4 | 0 | 1 | 0 | 0 | 21 |
-| 360d | 2025-12-09 | 5 | 0 | 1 | 1 | 2 | 27 |
-| last720d | 2024-12-14 | 10 | 1 | 1 | 9 | 5 | 78 |
+| 30d | 2026-11-05 | 2 | 1 | 0 | 0 | 0 | 13 |
+| last60d | 2026-10-06 | 3 | 1 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-06 | 3 | 1 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-08 | 4 | 1 | 0 | 0 | 0 | 24 |
+| 360d | 2025-12-10 | 5 | 1 | 0 | 1 | 1 | 30 |
+| last720d | 2024-12-15 | 10 | 2 | 0 | 9 | 5 | 81 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for zimfw lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:30:16Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:37:13Z._
