@@ -12,18 +12,6 @@ Zim Framework: The Zsh configuration framework with blazing speed and modular ex
 x install zimfw
 ```
 
-## Code insight
-
-Total: **2,357** lines of code across **35** files in the top 5 languages.
-
-| Language | Code | Comments | Blanks | Files |
-|----------|-----:|---------:|-------:|------:|
-| RubyHtml | 1,178 | 0 | 8 | 30 |
-| Zsh | 1,123 | 97 | 37 | 1 |
-| Bash | 43 | 2 | 2 | 1 |
-| Makefile | 13 | 0 | 4 | 1 |
-| Markdown | 0 | 751 | 193 | 2 |
-
 ## OpenSSF Scorecard
 
 Overall score: **3.8 / 10**
@@ -48,7 +36,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,735 · **Forks**: 182 · **Open issues**: 328 · **Contributors**: 42
+- **Stars**: 4,736 · **Forks**: 182 · **Open issues**: 328 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -58,12 +46,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 1 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-15 | 3 | 1 | 0 | 0 | 0 | 19 |
-| 90d | 2026-09-15 | 3 | 1 | 0 | 0 | 0 | 19 |
-| last180d | 2026-06-17 | 4 | 1 | 0 | 0 | 0 | 24 |
-| 360d | 2025-12-19 | 5 | 1 | 0 | 1 | 1 | 26 |
-| last720d | 2024-12-24 | 10 | 2 | 0 | 9 | 5 | 81 |
+| 30d | 2026-11-15 | 1 | 1 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-16 | 3 | 1 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-16 | 3 | 1 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-18 | 4 | 1 | 0 | 0 | 0 | 24 |
+| 360d | 2025-12-20 | 4 | 1 | 0 | 1 | 1 | 26 |
+| last720d | 2024-12-25 | 10 | 2 | 0 | 9 | 5 | 81 |
 
 ## Release assets
 
@@ -81,4 +69,4 @@ Install metadata for zimfw lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:17:35Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:30:53Z._
