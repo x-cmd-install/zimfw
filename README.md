@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,737 · **Forks**: 182 · **Open issues**: 328 · **Contributors**: 42
+- **Stars**: 4,736 · **Forks**: 182 · **Open issues**: 328 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 1 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-17 | 3 | 1 | 0 | 0 | 0 | 19 |
-| 90d | 2026-09-17 | 3 | 1 | 0 | 0 | 0 | 19 |
-| last180d | 2026-06-19 | 4 | 1 | 0 | 0 | 0 | 24 |
-| 360d | 2025-12-21 | 4 | 1 | 0 | 1 | 1 | 26 |
-| last720d | 2024-12-26 | 10 | 2 | 0 | 9 | 5 | 81 |
+| 30d | 2026-11-18 | 0 | 1 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-19 | 3 | 1 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-19 | 3 | 1 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-21 | 4 | 1 | 0 | 0 | 0 | 24 |
+| 360d | 2025-12-23 | 4 | 1 | 0 | 1 | 1 | 26 |
+| last720d | 2024-12-28 | 10 | 2 | 0 | 9 | 5 | 81 |
 
 ## Release assets
 
@@ -71,6 +71,17 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [zimfw.zsh](https://github.com/zimfw/zimfw/releases/download/v1.21.1/zimfw.zsh) | 52.5 KiB | `other` |
 | [zimfw.zsh.gz](https://github.com/zimfw/zimfw/releases/download/v1.21.1/zimfw.zsh.gz) | 13.6 KiB | `other` |
+
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/zimfw). **8** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.21.1` | ✅ latest |
+| Debian 14 | `1.21.1` | ✅ latest |
+| Homebrew | `1.21.1` | ✅ latest |
+| Nix unstable | `1.20.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +92,4 @@ Install metadata for zimfw lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:18:55Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:55:08Z._
